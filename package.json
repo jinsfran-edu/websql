@@ -2,6 +2,7 @@
   "name": "websql-runner",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Web SQL runner for SQL Server, MySQL, and PostgreSQL deployable to Azure",
   "main": "server.js",
   "scripts": {

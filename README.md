@@ -161,3 +161,7 @@ Respuesta:
 - Esta app ejecuta SQL arbitrario con credenciales definidas por entorno.
 - Úsala en entornos controlados, con usuarios de BD de mínimo privilegio.
 - Restringe CORS y protege acceso con autenticación si se publicará en internet.
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
